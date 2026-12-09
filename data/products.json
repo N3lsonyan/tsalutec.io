@@ -1,6 +1,6 @@
 {
   "store": {
-    "brand": "TSALUTEC ELECTRONICS",
+    "brand": "TSALUTEC ELECTRONIC CENTRE",
     "announcement": "Luthuli Ave & Tom Mboya St, Nairobi • Mon–Sat 9 AM – 6 PM • Direct Gear Inquiries",
     "location": "Junction of Luthuli Ave & Tom Mboya St (Opp. National Archives), Nairobi",
     "phoneDisplay": "+254 700 000 000",
@@ -215,8 +215,8 @@
   ],
   "services": [
     {
-      "id": "photography",
-      "title": "professional photography services",
+      "id": "Photography",
+      "title": "Professional Photography Services",
       "description": "Photography offers a wide variety of Photography Services including: wedding photography, club parties and concerts among many others. We have experienced photographers who not only have the latest camera gear and lighting equipment at our disposal, we also have years of experience.",
       "highlights": [
         "Weddings, club parties & concerts",
@@ -232,8 +232,8 @@
       ]
     },
     {
-      "id": "deejay",
-      "title": "deejay services",
+      "id": "Deejay",
+      "title": "Deejay Services",
       "description": "Top notch deejay services, music fit for all demographics and occasions mixed expertly in real time thus giving you a taste of quality entertainment which is the number of priority. The services are designed just for you in that, selecting the entertainment for your event is one of the most important decisions you will have to make about your special day. Your event is a unique reflection of your celebration and your desire to share your joy with others.",
       "highlights": [
         "Live real-time mixing",
@@ -242,15 +242,15 @@
       ],
       "whatsapp_text": "Hi Tsalutec Electronic Centre, I'd like to inquire about Deejay Services.",
       "images": [
-        "assets/images/products/Sony 50mm Prime Lens.webp",
-        "assets/images/products/Canon-RF-50mm-f1.8-STM.webp",
-        "assets/images/products/Nikon 55-200mm Zoom Lens.jpeg",
-        "assets/images/products/Sony A6000.jpg"
+        "assets/images/products/Deejay.jpg",
+        "assets/images/products/Deejay1.jpg",
+        "assets/images/products/Deejay2.jpeg",
+        "assets/images/products/Deejay3.jpeg"
       ]
     },
     {
-      "id": "transportation",
-      "title": "transportation",
+      "id": "Transportation",
+      "title": "Transportation",
       "description": "Our mission is to provide best in class transportation services to our customer's safely and efficiently by utilizing quality personnel and resources. Offer cost effective, environmentally friendly and problem-solving solutions that assist our customers in achieving their objectives.",
       "highlights": [
         "Safe & efficient dispatch",
@@ -259,10 +259,10 @@
       ],
       "whatsapp_text": "Hi Tsalutec Electronic Centre, I'd like to inquire about Transportation services.",
       "images": [
-        "assets/images/products/Canon 28-70mm.jpg",
-        "assets/images/products/EOS 250D.jpg",
-        "assets/images/products/Hard Disk 1TB.jpg",
-        "assets/images/products/canon-eos-body.webp"
+        "assets/images/products/Transportation.jpg",
+        "assets/images/products/Transportation1.jpg",
+        "assets/images/products/Transportation2.jpg",
+        "assets/images/products/Transportation3.jpg"
       ]
     }
   ]
