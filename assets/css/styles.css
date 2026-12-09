@@ -8,6 +8,8 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
@@ -16,6 +18,8 @@ body {
   color: var(--text-main);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 a {
@@ -63,9 +67,11 @@ button, input, select, textarea {
 .header-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   min-height: 72px;
-  gap: 20px;
+  padding: 12px 0;
+  gap: 28px 40px;
+  flex-wrap: wrap;
 }
 
 .brand-mark {
@@ -79,17 +85,26 @@ button, input, select, textarea {
 
 .nav-menu {
   display: flex;
-  gap: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
   font-size: 13px;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+}
+
+.nav-menu a {
+  color: var(--text-main);
   white-space: nowrap;
+  transition: opacity 0.18s ease, color 0.18s ease;
 }
 
 .nav-menu a:hover,
 .nav-menu a.active {
   color: var(--text-muted);
+  opacity: 0.65;
 }
 
 /* Hero */
@@ -184,7 +199,11 @@ button, input, select, textarea {
   letter-spacing: 0.07em;
   border: 1px solid transparent;
   cursor: pointer;
-  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  transition: opacity 0.18s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.72;
 }
 
 .btn-primary {
@@ -197,6 +216,7 @@ button, input, select, textarea {
   background: #f2f2ee;
   color: #0b0e10;
   border-color: #f2f2ee;
+  opacity: 0.85;
 }
 
 .btn-light {
@@ -208,6 +228,7 @@ button, input, select, textarea {
 .btn-light:hover {
   background: #d6dad8;
   border-color: #d6dad8;
+  opacity: 0.82;
 }
 
 .btn-outline {
@@ -219,6 +240,7 @@ button, input, select, textarea {
 .btn-outline:hover {
   background: #222a31;
   border-color: #7a8894;
+  opacity: 0.75;
 }
 
 .btn-whatsapp {
@@ -230,6 +252,7 @@ button, input, select, textarea {
 .btn-whatsapp:hover {
   background: #1c4c30;
   border-color: #32945a;
+  opacity: 0.75;
 }
 
 .btn-row {
@@ -331,11 +354,13 @@ button, input, select, textarea {
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
+  transition: opacity 0.18s ease, background 0.2s ease, border-color 0.2s ease;
 }
 
 .filter-pill:hover {
   background: #222a31;
   border-color: #6c7a86;
+  opacity: 0.85;
 }
 
 .filter-pill.active {
@@ -425,6 +450,37 @@ button, input, select, textarea {
   color: var(--text-muted);
   margin-bottom: 14px;
   flex: 1;
+}
+
+/* Services Page */
+.service-block {
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 44px;
+}
+
+.service-media-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+  gap: 12px;
+  background: var(--bg-surface);
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+}
+
+.service-media-card {
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.service-media-card img,
+.service-media-card video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 /* Product Detail & Forms */
@@ -537,21 +593,32 @@ button, input, select, textarea {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: auto;
-    padding: 10px 0;
-    gap: 8px;
+    padding: 12px 0;
+    gap: 10px;
   }
+
   .brand-mark {
-    font-size: 16px;
+    font-size: 18px;
     text-align: center;
   }
+
   .nav-menu {
     order: -1;
-    gap: 12px;
-    font-size: 11px;
-    flex-wrap: wrap;
+    gap: 8px 14px;
+    font-size: 12px;
     justify-content: center;
   }
+
+  .service-media-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-banner {
+    height: auto;
+    min-height: 420px;
+    padding: 56px 0;
+  }
+
   .two-col,
   .footer-cols {
     grid-template-columns: 1fr;
