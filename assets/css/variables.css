@@ -1,0 +1,17 @@
+:root {
+  --bg-dark: #090b0d;
+  --bg-page: #0e1113;
+  --bg-surface: #15191d;
+  --bg-card: #1b2126;
+  --text-main: #f2f2ee;
+  --text-muted: #9aa5b1;
+  --border-subtle: #28313a;
+  --accent: #f2f2ee;
+  --accent-hover: #d8dcd8;
+  --whatsapp: #25d366;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --container-w: 1180px;
+  --radius-sm: 6px;
+  --radius-pill: 999px;
+}

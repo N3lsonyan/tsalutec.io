@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#161b1f" />
+  <rect x="48" y="48" width="704" height="904" rx="12" fill="none" stroke="#2e3842" stroke-width="2" />
+  <text x="400" y="485" fill="#9aa5b1" font-family="sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="3">CHRISWAVE MEDIA</text>
+  <text x="400" y="525" fill="#63707d" font-family="sans-serif" font-size="15" text-anchor="middle">Product Image Pending</text>
+</svg>

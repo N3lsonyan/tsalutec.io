@@ -1,0 +1,269 @@
+{
+  "store": {
+    "brand": "TSALUTEC ELECTRONIC CENTRE",
+    "announcement": "Luthuli Ave & Tom Mboya St, Nairobi • Mon–Sat 9 AM – 6 PM • Direct Gear Inquiries",
+    "location": "Junction of Luthuli Ave & Tom Mboya St (Opp. National Archives), Nairobi",
+    "phoneDisplay": "+254 700 000 000",
+    "whatsappNumber": "254728078969",
+    "hoursDisplay": "Mon–Sat, 9:00 AM – 6:00 PM"
+  },
+  "categories": [
+    {
+      "name": "Cameras",
+      "title": "DSLR & Mirrorless Bodies",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "name": "Lenses",
+      "title": "Prime & Zoom Lenses",
+      "image": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "name": "Accessories",
+      "title": "Storage & Creator Bags",
+      "image": "https://images.unsplash.com/photo-1531492746076-161ca9bcad58?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "sku": "CW-CAM-101",
+      "name": "Canon EOS R Body",
+      "category": "Cameras",
+      "price_kes": 135000,
+      "badge": "In Stock",
+      "featured": true,
+      "short_desc": "Full-frame mirrorless body with fast Dual Pixel AF for photo and video.",
+      "specs": [
+        "30.3MP Full-Frame CMOS Sensor",
+        "DIGIC 8 Image Processor",
+        "4K UHD Video Recording",
+        "Vari-Angle Touchscreen LCD"
+      ],
+      "image": "assets/images/products/canon-eos-body.webp"
+    },
+    {
+      "id": 2,
+      "sku": "CW-CAM-102",
+      "name": "Sony A7 IV Mirrorless Camera",
+      "category": "Cameras",
+      "price_kes": 255000,
+      "badge": "Pro Pick",
+      "featured": true,
+      "short_desc": "High-resolution hybrid camera built for commercial shoots and 4K 60p video.",
+      "specs": [
+        "33MP Full-Frame Exmor R Sensor",
+        "4K 60p 10-bit 4:2:2 Video",
+        "Real-Time Eye AF for Photo & Video",
+        "Dual CFexpress Type A / SD Card Slots"
+      ],
+      "image": "assets/images/products/sony-a7.jpeg"
+    },
+    {
+      "id": 3,
+      "sku": "CW-CAM-103",
+      "name": "Sony A6400 Mirrorless Camera",
+      "category": "Cameras",
+      "price_kes": 95000,
+      "badge": "Popular",
+      "featured": true,
+      "short_desc": "Compact APS-C body with fast autofocus and 180-degree flip screen for creators.",
+      "specs": [
+        "24.2MP APS-C Exmor CMOS Sensor",
+        "425 Phase-Detection AF Points",
+        "4K HDR Video Recording",
+        "180-Degree Tiltable Touch Screen"
+      ],
+      "image": "assets/images/products/sony A6400.jpg"
+    },
+    {
+      "id": 4,
+      "sku": "CW-CAM-104",
+      "name": "Canon EOS 750D (Ex-UK + 32GB Card)",
+      "category": "Cameras",
+      "price_kes": 54000,
+      "badge": "Ex-UK Deal",
+      "featured": true,
+      "short_desc": "Versatile DSLR kit ideal for portraits, events, and studio starters.",
+      "specs": [
+        "24.2MP APS-C CMOS Sensor",
+        "19-Point All Cross-Type AF",
+        "Built-in Wi-Fi & NFC",
+        "Includes 32GB SD Memory Card"
+      ],
+      "image": "assets/images/products/Canon-EOS-750D.jpg"
+    },
+    {
+      "id": 5,
+      "sku": "CW-CAM-105",
+      "name": "Canon EOS 250D (Ex-UK)",
+      "category": "Cameras",
+      "price_kes": 63000,
+      "badge": "Ex-UK Deal",
+      "featured": false,
+      "short_desc": "Lightweight DSLR with 4K movie capture and reliable battery life.",
+      "specs": [
+        "24.1MP APS-C CMOS Sensor",
+        "4K UHD Video Recording",
+        "Guided Mode & Dual Pixel AF",
+        "Compact Travel Body"
+      ],
+      "image": "assets/images/products/EOS 250D.jpg"
+    },
+    {
+      "id": 6,
+      "sku": "CW-LNS-201",
+      "name": "Sony 50mm f/1.8 Prime Lens",
+      "category": "Lenses",
+      "price_kes": 29500,
+      "badge": "Best Seller",
+      "featured": true,
+      "short_desc": "Bright standard prime for crisp portraits and clean low-light shots.",
+      "specs": [
+        "50mm Focal Length (E-Mount)",
+        "f/1.8 Maximum Aperture",
+        "7-Blade Circular Diaphragm",
+        "Lightweight 186g Build"
+      ],
+      "image": "assets/images/products/Sony 50mm Prime Lens.webp"
+    },
+    {
+      "id": 7,
+      "sku": "CW-LNS-202",
+      "name": "Canon RF 50mm f/1.8 STM Lens",
+      "category": "Lenses",
+      "price_kes": 24500,
+      "badge": "Essential",
+      "featured": true,
+      "short_desc": "Compact prime lens for crisp portraits and everyday shooting.",
+      "specs": [
+        "50mm Focal Length (RF Mount)",
+        "f/1.8 Maximum Aperture",
+        "Quiet STM Autofocus",
+        "Lightweight Everyday Build"
+      ],
+      "image": "assets/images/products/Canon-RF-50mm-f1.8-STM.webp"
+    },
+    {
+      "id": 8,
+      "sku": "CW-LNS-203",
+      "name": "Nikon 55-200mm Zoom Lens",
+      "category": "Lenses",
+      "price_kes": 15500,
+      "badge": "Value",
+      "featured": true,
+      "short_desc": "Telephoto zoom range for events, stage coverage, and outdoor detail.",
+      "specs": [
+        "55-200mm Telephoto Zoom",
+        "Nikon F-Mount Compatibility",
+        "Compact Everyday Profile",
+        "Multi-Coated Glass Elements"
+      ],
+      "image": "assets/images/products/Nikon 55-200mm Zoom Lens.jpeg"
+    },
+    {
+      "id": 9,
+      "sku": "CW-LNS-204",
+      "name": "Canon 28-70mm Zoom Lens (Ex-UK)",
+      "category": "Lenses",
+      "price_kes": 65000,
+      "badge": "Ex-UK",
+      "featured": false,
+      "short_desc": "Flexible everyday zoom covering wide angles through short portraits.",
+      "specs": [
+        "28-70mm Focal Length Range",
+        "Versatile Studio & Event Zoom",
+        "Sharp Contrast & Color",
+        "Ready for Full-Frame & APS-C"
+      ],
+      "image": "assets/images/products/Canon 28-70mm.jpg"
+    },
+    {
+      "id": 10,
+      "sku": "CW-ACC-301",
+      "name": "Toshiba Hard Disk",
+      "category": "Accessories",
+      "price_kes": 10000,
+      "badge": "Ready Kit",
+      "featured": true,
+      "short_desc": "Toshiba Internal Hard Drive",
+      "specs": [
+        "Toshiba 1TB 3.5",
+        "Desktop 7200rpm",
+        "Internal Hard Drive",
+        "Inspected at Luthuli Ave Shop"
+      ],
+      "image": "assets/images/products/Hard Disk 1TB.jpg"
+    },
+    {
+      "id": 11,
+      "sku": "CW-ACC-303",
+      "name": "Sony A6000",
+      "category": "Cameras",
+      "price_kes": 120000,
+      "badge": "Ex-UK",
+      "featured": true,
+      "short_desc": "Tested mirrorless kit ready for studio portraits, shoots, and field work.",
+      "specs": [
+        "24.2MP APS-C CMOS Sensor",
+        "25-Point All Cross-Type AF",
+        "Built-in Wi-Fi & NFC",
+        "Inspected at Luthuli Ave Shop"
+      ],
+      "image": "assets/images/products/Sony A6000.jpg"
+    }
+  ],
+  "services": [
+    {
+      "id": "photography",
+      "title": "professional photography services",
+      "description": "Photography offers a wide variety of Photography Services including: wedding photography, club parties and concerts among many others. We have experienced photographers who not only have the latest camera gear and lighting equipment at our disposal, we also have years of experience.",
+      "highlights": [
+        "Weddings, club parties & concerts",
+        "Pro camera & lighting setups",
+        "Experienced event photographers"
+      ],
+      "whatsapp_text": "Hi Tsalutec Electronic Centre, I'd like to inquire about Professional Photography Services.",
+      "images": [
+        "assets/images/products/canon-eos-body.webp",
+        "assets/images/products/sony-a7.jpeg",
+        "assets/images/products/sony A6400.jpg",
+        "assets/images/products/Canon-EOS-750D.jpg"
+      ]
+    },
+    {
+      "id": "deejay",
+      "title": "deejay services",
+      "description": "Top notch deejay services, music fit for all demographics and occasions mixed expertly in real time thus giving you a taste of quality entertainment which is the number of priority. The services are designed just for you in that, selecting the entertainment for your event is one of the most important decisions you will have to make about your special day. Your event is a unique reflection of your celebration and your desire to share your joy with others.",
+      "highlights": [
+        "Live real-time mixing",
+        "All demographics & occasions",
+        "Event-tailored entertainment"
+      ],
+      "whatsapp_text": "Hi Tsalutec Electronic Centre, I'd like to inquire about Deejay Services.",
+      "images": [
+        "assets/images/products/Sony 50mm Prime Lens.webp",
+        "assets/images/products/Canon-RF-50mm-f1.8-STM.webp",
+        "assets/images/products/Nikon 55-200mm Zoom Lens.jpeg",
+        "assets/images/products/Sony A6000.jpg"
+      ]
+    },
+    {
+      "id": "transportation",
+      "title": "transportation",
+      "description": "Our mission is to provide best in class transportation services to our customer's safely and efficiently by utilizing quality personnel and resources. Offer cost effective, environmentally friendly and problem-solving solutions that assist our customers in achieving their objectives.",
+      "highlights": [
+        "Safe & efficient dispatch",
+        "Quality personnel & resources",
+        "Cost-effective event & group transport"
+      ],
+      "whatsapp_text": "Hi Tsalutec Electronic Centre, I'd like to inquire about Transportation services.",
+      "images": [
+        "assets/images/products/Canon 28-70mm.jpg",
+        "assets/images/products/EOS 250D.jpg",
+        "assets/images/products/Hard Disk 1TB.jpg",
+        "assets/images/products/canon-eos-body.webp"
+      ]
+    }
+  ]
+}
