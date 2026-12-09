@@ -1,11 +1,11 @@
-(() => {
+    (() => {
   const BUILD_TAG = String(Date.now());
   const DATA_URL = `data/products.json?v=${BUILD_TAG}`;
   const FALLBACK_IMG = "assets/images/products/placeholder.svg";
 
   const DEFAULT_DATA = {
     store: {
-      brand: "CHRISWAVE MEDIA",
+      brand: "TSALUTEC ELECTRONIC CENTRE",
       announcement: "Luthuli Ave & Tom Mboya St, Nairobi • Mon–Sat 9 AM – 6 PM • Direct Gear Inquiries",
       location: "Junction of Luthuli Ave & Tom Mboya St (Opp. National Archives), Nairobi",
       phoneDisplay: "+254 700 000 000",
@@ -55,7 +55,7 @@
         description:
           "Photography offers a wide variety of Photography Services including: wedding photography, club parties and concerts among many others. We have experienced photographers who not only have the latest camera gear and lighting equipment at our disposal, we also have years of experience.",
         highlights: ["Weddings, club parties & concerts", "Pro camera & lighting setups"],
-        whatsapp_text: "Hi Chriswave Media, I'd like to inquire about Professional Photography Services.",
+        whatsapp_text: "Hi Tsalutec Electronic Centre, I'd like to inquire about Professional Photography Services.",
         images: ["assets/images/products/canon-eos-body.webp"]
       },
       {
@@ -64,7 +64,7 @@
         description:
           "Top notch Deejay services, music fit for all demographics and occasions mixed expertly in real time thus giving you a taste of quality entertainment which is the number of priority.",
         highlights: ["Live real-time mixing", "All demographics & occasions"],
-        whatsapp_text: "Hi Chriswave Media, I'd like to inquire about Deejay Services.",
+        whatsapp_text: "Hi Tsalutec Electronic Centre, I'd like to inquire about Deejay Services.",
         images: ["assets/images/products/sony-a7.jpeg"]
       },
       {
@@ -73,7 +73,7 @@
         description:
           "Our mission is to provide best in class transportation services to our customer's safely and efficiently by utilizing quality personnel and resources.",
         highlights: ["Safe & efficient dispatch", "Quality personnel & resources"],
-        whatsapp_text: "Hi Chriswave Media, I'd like to inquire about Transportation services.",
+        whatsapp_text: "Hi Tsalutec Electronic Centre, I'd like to inquire about Transportation services.",
         images: ["assets/images/products/Canon 28-70mm.jpg"]
       }
     ]
@@ -320,7 +320,7 @@
           return `
             <article style="border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:44px;">
               <div style="text-align:center;max-width:760px;margin:0 auto 20px;">
-                <h2 style="font-size:26px;text-transform:lowercase;margin:0 0 10px;">${escapeHtml(svc.title)}</h2>
+                <h2 style="font-size:26px;text-transform:capitalize;margin:0 0 10px;">${escapeHtml(svc.title)}</h2>
                 <p style="color:var(--text-muted);margin:0 auto 14px;line-height:1.6;">${escapeHtml(svc.description)}</p>
                 ${
                   highlights.length > 0
